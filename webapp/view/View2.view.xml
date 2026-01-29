@@ -1,0 +1,12 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page2" title="View2 Page">
+    <content>
+    <VBox class="sapUiSmallMargin" id="VBox2">
+  <!-- <Text id="txt3" text="Dear Vinay," /> -->
+  <Text id="txt4" text="Welcome to the page 'View2' of Project1" class="sapUiTinyMarginTop" />
+</VBox>
+  </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,17 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="View1 Page">
+    <content>
+    <VBox class="sapUiSmallMargin" id="VBox1">
+  <Text id="txt1" text="Dear Vinay," />
+  <Text id="txt2" text="Welcome to the page 'View1' of Project1" class="sapUiTinyMarginTop" />
+</VBox>
+<Link id="link1"
+          text="Go to View2"
+          press="onNavigateToView2"
+          class="sapUiSmallMarginTop" />
+
+  </content>
+    </Page>
+</mvc:View>
